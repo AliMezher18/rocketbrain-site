@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Privacy Policy · RocketBrain</title>
-<meta name="description" content="What RocketBrain collects (very little), why, and who else handles it.">
+<meta name="description" content="What RocketBrain collects, why, and who else handles it.">
 <link rel="canonical" href="https://getrocketbrain.com/privacy">
 <meta name="theme-color" content="#110b26">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
@@ -22,13 +22,13 @@
 
   <main id="main" class="doc">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective 18 December 2026</p>
+    <p class="meta">Effective 18 December 2026 · Updated 18 December 2026 to add optional accounts</p>
 
     <div class="summary">
       <strong>The short version</strong>
       <ul>
-        <li>There are no accounts. You never give us your name, email or password to use the app.</li>
-        <li>Your lesson progress stays on your phone. We don't receive it.</li>
+        <li>You can use RocketBrain without an account. Then your lesson progress stays on your phone and we don't receive it.</li>
+        <li>If you choose to sign in with Apple or Google, we keep your name, email and progress so you can pick up on any device. You can delete the account from the app at any time.</li>
         <li>Apple or Google take your payment. We never see your card.</li>
         <li>We don't show ads, we don't track you across other apps or websites, and we don't sell or share personal data.</li>
       </ul>
@@ -36,29 +36,39 @@
 
     <p>This policy covers the RocketBrain app for iPhone, iPad and Android and the website getrocketbrain.com. RocketBrain is made by MEZHER LLC ("we", "us"). If anything here is unclear, write to <a href="mailto:support@getrocketbrain.com">support@getrocketbrain.com</a>.</p>
 
-    <h2>1. What stays on your device</h2>
-    <p>The app saves your progress, streak, settings and which lessons you have finished in the app's own storage on your phone. This data is not sent to us. If your phone makes a backup (for example iCloud or Google backup), it may be included in that backup under your own Apple or Google account. Deleting the app deletes this data from the phone.</p>
+    <h2>1. Using the app without an account</h2>
+    <p>The app saves your progress, streak, settings and which lessons you have finished in the app's own storage on your phone. If you don't sign in, this data is not sent to us. If your phone makes a backup (for example iCloud or Google backup), it may be included in that backup under your own Apple or Google account. Deleting the app deletes this data from the phone.</p>
 
-    <h2>2. Subscriptions and purchases</h2>
+    <h2>2. If you create an account</h2>
+    <p>Signing in is optional. If you sign in with Apple or Google, we receive and keep:</p>
+    <ul>
+      <li>your name and email address, as Apple or Google share them with us (with Sign in with Apple you can choose to hide your real email, and we then get a private relay address),</li>
+      <li>an account ID,</li>
+      <li>your learning progress: lessons finished, XP, streak and settings.</li>
+    </ul>
+    <p>We use this only to run your account and keep your progress in sync between your devices. It is stored with <strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore), which works on our behalf. We never sell it or use it for advertising.</p>
+    <p>You can delete your account at any time in the app under <strong>Me &gt; Delete account</strong>. This deletes your account and the progress stored with it, and revokes RocketBrain's access to your Sign in with Apple login. Firebase removes the deleted data from its backups on its own schedule, normally within a few weeks.</p>
+
+    <h2>3. Subscriptions and purchases</h2>
     <p>RocketBrain Premium is sold through the Apple App Store and Google Play. Apple or Google handle the payment and your billing details under their own privacy policies. We never receive your card number, billing address or store account password.</p>
     <p>To know whether you have Premium, the app uses <strong>RevenueCat</strong>, a subscription service that works on our behalf. When you open the app or make or restore a purchase, RevenueCat receives:</p>
     <ul>
-      <li>a random ID that RevenueCat creates for your copy of the app (it isn't tied to your name or email),</li>
+      <li>an ID for your copy of the app, or your RocketBrain account ID if you are signed in, so Premium follows your account (RevenueCat does not receive your name or email from us),</li>
       <li>the purchase receipt or transaction details from Apple or Google (product, price, currency, dates, renewal status),</li>
       <li>basic technical details: app version, operating system version, device country or store region and language, and your IP address, which is used for the connection and to work out an approximate country.</li>
     </ul>
     <p>We use this only to give you the features you paid for, to restore purchases, and to see totals such as how many people subscribe. RevenueCat's own policy is at <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
 
-    <h2>3. Lesson updates</h2>
-    <p>The app may download updated lesson files from our website so we can fix mistakes without a full app update. Like any web request, this sends your IP address and basic device details to the server that hosts our website (see section 4). The request does not include your progress or any ID.</p>
+    <h2>4. Lesson updates</h2>
+    <p>The app may download updated lesson files from our website so we can fix mistakes without a full app update. Like any web request, this sends your IP address and basic device details to the server that hosts our website (see section 5). The request does not include your progress or any ID.</p>
 
-    <h2>4. This website</h2>
+    <h2>5. This website</h2>
     <p>getrocketbrain.com has no cookies, no analytics and no forms. It is hosted on <strong>GitHub Pages</strong>. GitHub records visitors' IP addresses in server logs for security and to keep the service running, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
 
-    <h2>5. When you contact us</h2>
+    <h2>6. When you contact us</h2>
     <p>If you email us, we receive your email address and whatever you write. We use it only to answer you and to fix what you reported. We delete support emails within 24 months unless we need them longer to deal with a legal claim.</p>
 
-    <h2>6. What we don't do</h2>
+    <h2>7. What we don't do</h2>
     <ul>
       <li>We don't run advertising in the app.</li>
       <li>We don't track you across other companies' apps or websites, and we don't ask for permission to.</li>
@@ -67,32 +77,33 @@
     </ul>
     <p>If we ever add something new, such as crash reports or anonymous usage statistics, we will update this policy and the privacy details on the App Store and Google Play before that version is released.</p>
 
-    <h2>7. Who handles data for us</h2>
+    <h2>8. Who handles data for us</h2>
     <table>
       <tr><th>Service</th><th>What for</th><th>Data</th></tr>
       <tr><td>Apple App Store, Google Play</td><td>Payments, app delivery</td><td>Handled under your Apple or Google account and their policies</td></tr>
-      <tr><td>RevenueCat, Inc. (USA)</td><td>Checking and restoring subscriptions</td><td>Random app ID, purchase records, technical details (section 2)</td></tr>
+      <tr><td>Google LLC: Firebase (USA)</td><td>Optional accounts and progress sync</td><td>Name, email, account ID, progress (section 2), technical details needed to sign in</td></tr>
+      <tr><td>RevenueCat, Inc. (USA)</td><td>Checking and restoring subscriptions</td><td>App or account ID, purchase records, technical details (section 3)</td></tr>
       <tr><td>GitHub, Inc. (USA)</td><td>Hosting this website and lesson updates</td><td>IP address and request details in server logs</td></tr>
     </table>
     <p>These companies may process data in the United States and other countries. Where the law requires it, transfers rely on safeguards such as the EU Standard Contractual Clauses that these providers offer.</p>
 
-    <h2>8. Legal basis (EU, UK and similar laws)</h2>
-    <p>We process purchase data because we need it to provide the subscription you bought (performance of a contract). We process technical data and support emails because we have a legitimate interest in keeping the app working and answering you.</p>
+    <h2>9. Legal basis (EU, UK and similar laws)</h2>
+    <p>We process account data and purchase data because we need them to provide the account and the subscription you asked for (performance of a contract). We process technical data and support emails because we have a legitimate interest in keeping the app working and answering you.</p>
 
-    <h2>9. Your rights</h2>
-    <p>Depending on where you live, you can ask to see, correct, delete or get a copy of personal data about you, or object to how it is used. Because we don't hold accounts, the main data we can act on is your subscription record at RevenueCat and any emails you sent us. To make a request, email <a href="mailto:support@getrocketbrain.com">support@getrocketbrain.com</a>. If you have a subscription, include the order number from your Apple or Google receipt email so we can find your record. We will reply within 30 days. You can also complain to your local data protection authority.</p>
-    <p>To delete the progress on your phone, delete the app. Deleting the app does not cancel a subscription; see <a href="/support">Support</a> for how to cancel.</p>
+    <h2>10. Your rights</h2>
+    <p>Depending on where you live, you can ask to see, correct, delete or get a copy of personal data about you, or object to how it is used. The data we can act on is your account (if you made one), your subscription record at RevenueCat and any emails you sent us. You can delete your account yourself in the app under Me &gt; Delete account. To make a request, email <a href="mailto:support@getrocketbrain.com">support@getrocketbrain.com</a>. If you have a subscription, include the order number from your Apple or Google receipt email so we can find your record. We will reply within 30 days. You can also complain to your local data protection authority.</p>
+    <p>To delete the progress on your phone, delete the app. Deleting the app or your account does not cancel a subscription; see <a href="/support">Support</a> for how to cancel.</p>
 
-    <h2>10. Children</h2>
+    <h2>11. Children</h2>
     <p>RocketBrain is meant for a general audience and is not directed at children under 13. We don't knowingly collect personal information from children. If you think a child has sent us personal information, email us and we will delete it.</p>
 
-    <h2>11. Security</h2>
-    <p>Data sent between the app and RevenueCat or our website is encrypted in transit (HTTPS). We keep what we hold to the minimum described here and limit who can access it.</p>
+    <h2>12. Security</h2>
+    <p>Data sent between the app and Firebase, RevenueCat or our website is encrypted in transit (HTTPS), and account data is only readable by the signed-in account it belongs to. We keep what we hold to the minimum described here and limit who can access it.</p>
 
-    <h2>12. Changes</h2>
+    <h2>13. Changes</h2>
     <p>If we change this policy, we will post the new version here and update the date at the top. If a change is significant, we will also mention it in the app.</p>
 
-    <h2>13. Contact</h2>
+    <h2>14. Contact</h2>
     <p>MEZHER LLC<br><a href="mailto:support@getrocketbrain.com">support@getrocketbrain.com</a></p>
   </main>
 </div>
