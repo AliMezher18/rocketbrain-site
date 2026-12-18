@@ -49,6 +49,7 @@
       <li>your learning progress: lessons finished, XP, streak and settings.</li>
     </ul>
     <p>We use this only to run your account and keep your progress in sync between your devices. It is stored with <strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore), which works on our behalf. We never sell it or use it for advertising.</p>
+    <p><strong>Leagues, friends and invite codes (optional).</strong> If you join a league, other signed-in learners can see the name you choose for it, your XP for the week and your streak. Your email is never shown. Friends you add with their code see the same. Each account has a friend code; when someone new uses your code, we store that they used it and whose code it was, so both of you get a free week of Premium. To check that an invite is from someone new, the app keeps the date it was first opened on your phone (in the phone's secure storage, which on iPhone stays after the app is deleted); this never leaves your phone. You can leave a league at any time in the app, which removes your league name. Names that others report as rude are removed.</p>
     <p>You can delete your account at any time in the app under <strong>Me &gt; Delete account</strong>. This deletes your account and the progress stored with it, and revokes RocketBrain's access to your Sign in with Apple login. Firebase removes the deleted data from its backups on its own schedule, normally within a few weeks.</p>
 
     <h2>3. Subscriptions and purchases</h2>
@@ -84,7 +85,7 @@
     <table>
       <tr><th>Service</th><th>What for</th><th>Data</th></tr>
       <tr><td>Apple App Store, Google Play</td><td>Payments, app delivery</td><td>Handled under your Apple or Google account and their policies</td></tr>
-      <tr><td>Google LLC: Firebase (USA)</td><td>Optional accounts and progress sync</td><td>Name, email, account ID, progress (section 2), technical details needed to sign in</td></tr>
+      <tr><td>Google LLC: Firebase (USA)</td><td>Optional accounts and progress sync</td><td>Name, email, account ID, progress, league name and weekly XP if you join a league, friend and invite codes (section 2), technical details needed to sign in</td></tr>
       <tr><td>RevenueCat, Inc. (USA)</td><td>Checking and restoring subscriptions</td><td>App or account ID, purchase records, technical details (section 3)</td></tr>
       <tr><td>Functional Software, Inc.: Sentry (USA)</td><td>Crash reports</td><td>Error details, app and system version, device model (section 4)</td></tr>
       <tr><td>PostHog, Inc. (USA)</td><td>Anonymous usage statistics</td><td>Random app ID, in-app events, app and system version (section 4)</td></tr>
@@ -103,7 +104,7 @@
     <p>RocketBrain is meant for a general audience and is not directed at children under 13. We don't knowingly collect personal information from children. If you think a child has sent us personal information, email us and we will delete it.</p>
 
     <h2>12. Security</h2>
-    <p>Data sent between the app and Firebase, RevenueCat or our website is encrypted in transit (HTTPS), and account data is only readable by the signed-in account it belongs to. We keep what we hold to the minimum described here and limit who can access it.</p>
+    <p>Data sent between the app and Firebase, RevenueCat or our website is encrypted in transit (HTTPS), and account data is only readable by the signed-in account it belongs to (a league name, weekly XP and streak are shown to other signed-in learners only if you join a league). We keep what we hold to the minimum described here and limit who can access it.</p>
 
     <h2>13. Changes</h2>
     <p>If we change this policy, we will post the new version here and update the date at the top. If a change is significant, we will also mention it in the app.</p>
