@@ -37,7 +37,7 @@ Replace these in every `.html` file, then run `./scripts/check.sh` until it says
 
 - `LLC_LEGAL_NAME`: the LLC's exact legal name, e.g. `Example Labs LLC`
 - `LLC_STATE`: the state the LLC is registered in, e.g. `Delaware`
-- `LLC_POSTAL_ADDRESS`: a mailing address (a registered agent's address is fine)
+- A postal address can be added under the LLC name in the Contact sections later if wanted.
 
 ```
 sed -i 's/LLC_LEGAL_NAME/Example Labs LLC/g; s/LLC_STATE/Delaware/g; s/LLC_POSTAL_ADDRESS/1 Main St, City, ST 00000/g' *.html
