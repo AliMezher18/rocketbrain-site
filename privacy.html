@@ -23,7 +23,7 @@
 
   <main id="main" class="doc">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective 18 December 2026 · Updated 18 December 2026 to add optional accounts</p>
+    <p class="meta">Effective 18 December 2026 · Updated 18 December 2026 to add optional accounts, crash reports and anonymous usage statistics</p>
 
     <div class="summary">
       <strong>The short version</strong>
@@ -31,6 +31,7 @@
         <li>You can use RocketBrain without an account. Then your lesson progress stays on your phone and we don't receive it.</li>
         <li>If you choose to sign in with Apple or Google, we keep your name, email and progress so you can pick up on any device. You can delete the account from the app at any time.</li>
         <li>Apple or Google take your payment. We never see your card.</li>
+        <li>The app sends anonymous crash reports and usage statistics (such as "a lesson was finished") so we can fix problems and see where lessons are too hard. They carry no name, email or account ID.</li>
         <li>We don't show ads, we don't track you across other apps or websites, and we don't sell or share personal data.</li>
       </ul>
     </div>
@@ -48,6 +49,7 @@
       <li>your learning progress: lessons finished, XP, streak and settings.</li>
     </ul>
     <p>We use this only to run your account and keep your progress in sync between your devices. It is stored with <strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore), which works on our behalf. We never sell it or use it for advertising.</p>
+    <p><strong>Leagues, friends and invite codes (optional).</strong> If you join a league, other signed-in learners can see the name you choose for it, your XP for the week and your streak. Your email is never shown. Friends you add with their code see the same. Each account has a friend code; when someone new uses your code, we store that they used it and whose code it was, so both of you get a free week of Premium. To check that an invite is from someone new, the app keeps the date it was first opened on your phone (in the phone's secure storage, which on iPhone stays after the app is deleted); this never leaves your phone. You can leave a league at any time in the app, which removes your league name. Names that others report as rude are removed.</p>
     <p>You can delete your account at any time in the app under <strong>Me &gt; Delete account</strong>. This deletes your account and the progress stored with it, and revokes RocketBrain's access to your Sign in with Apple login. Firebase removes the deleted data from its backups on its own schedule, normally within a few weeks.</p>
 
     <h2>3. Subscriptions and purchases</h2>
@@ -60,8 +62,10 @@
     </ul>
     <p>We use this only to give you the features you paid for, to restore purchases, and to see totals such as how many people subscribe. RevenueCat's own policy is at <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
 
-    <h2>4. Lesson updates</h2>
+    <h2>4. Lesson updates, crash reports and usage statistics</h2>
     <p>The app may download updated lesson files from our website so we can fix mistakes without a full app update. Like any web request, this sends your IP address and basic device details to the server that hosts our website (see section 5). The request does not include your progress or any ID.</p>
+    <p><strong>Crash reports.</strong> If the app crashes or hits an error, it sends a report to <strong>Sentry</strong>: the error, where in the app it happened, the app and system version and the device model. Reports don't include your name, email, account ID, progress or IP address.</p>
+    <p><strong>Usage statistics.</strong> The app sends short anonymous events to <strong>PostHog</strong> so we can see how the app is used as a whole: for example that the app was opened, a lesson was started or finished, a practice round was done, a badge was earned or the Premium screen was shown, with details such as which lesson it was and how many answers were right first time. Events are tied to a random ID made by the app on your phone, not to your account, email or advertising ID. PostHog is set to discard IP addresses, and we don't build profiles of individual people from these events. Deleting the app deletes the random ID.</p>
 
     <h2>5. This website</h2>
     <p>getrocketbrain.com has no cookies, no analytics and no forms. It is hosted on <strong>GitHub Pages</strong>. GitHub records visitors' IP addresses in server logs for security and to keep the service running, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
@@ -76,20 +80,21 @@
       <li>We don't sell or share personal information, as those words are used in US state privacy laws.</li>
       <li>We don't ask for your location, contacts, photos, camera or microphone.</li>
     </ul>
-    <p>If we ever add something new, such as crash reports or anonymous usage statistics, we will update this policy and the privacy details on the App Store and Google Play before that version is released.</p>
 
     <h2>8. Who handles data for us</h2>
     <table>
       <tr><th>Service</th><th>What for</th><th>Data</th></tr>
       <tr><td>Apple App Store, Google Play</td><td>Payments, app delivery</td><td>Handled under your Apple or Google account and their policies</td></tr>
-      <tr><td>Google LLC: Firebase (USA)</td><td>Optional accounts and progress sync</td><td>Name, email, account ID, progress (section 2), technical details needed to sign in</td></tr>
+      <tr><td>Google LLC: Firebase (USA)</td><td>Optional accounts and progress sync</td><td>Name, email, account ID, progress, league name and weekly XP if you join a league, friend and invite codes (section 2), technical details needed to sign in</td></tr>
       <tr><td>RevenueCat, Inc. (USA)</td><td>Checking and restoring subscriptions</td><td>App or account ID, purchase records, technical details (section 3)</td></tr>
+      <tr><td>Functional Software, Inc.: Sentry (USA)</td><td>Crash reports</td><td>Error details, app and system version, device model (section 4)</td></tr>
+      <tr><td>PostHog, Inc. (USA)</td><td>Anonymous usage statistics</td><td>Random app ID, in-app events, app and system version (section 4)</td></tr>
       <tr><td>GitHub, Inc. (USA)</td><td>Hosting this website and lesson updates</td><td>IP address and request details in server logs</td></tr>
     </table>
     <p>These companies may process data in the United States and other countries. Where the law requires it, transfers rely on safeguards such as the EU Standard Contractual Clauses that these providers offer.</p>
 
     <h2>9. Legal basis (EU, UK and similar laws)</h2>
-    <p>We process account data and purchase data because we need them to provide the account and the subscription you asked for (performance of a contract). We process technical data and support emails because we have a legitimate interest in keeping the app working and answering you.</p>
+    <p>We process account data and purchase data because we need them to provide the account and the subscription you asked for (performance of a contract). We process technical data, crash reports, anonymous usage statistics and support emails because we have a legitimate interest in keeping the app working, improving the lessons and answering you.</p>
 
     <h2>10. Your rights</h2>
     <p>Depending on where you live, you can ask to see, correct, delete or get a copy of personal data about you, or object to how it is used. The data we can act on is your account (if you made one), your subscription record at RevenueCat and any emails you sent us. You can delete your account yourself in the app under Me &gt; Delete account. To make a request, email <a href="mailto:support@getrocketbrain.com">support@getrocketbrain.com</a>. If you have a subscription, include the order number from your Apple or Google receipt email so we can find your record. We will reply within 30 days. You can also complain to your local data protection authority.</p>
@@ -99,7 +104,7 @@
     <p>RocketBrain is meant for a general audience and is not directed at children under 13. We don't knowingly collect personal information from children. If you think a child has sent us personal information, email us and we will delete it.</p>
 
     <h2>12. Security</h2>
-    <p>Data sent between the app and Firebase, RevenueCat or our website is encrypted in transit (HTTPS), and account data is only readable by the signed-in account it belongs to. We keep what we hold to the minimum described here and limit who can access it.</p>
+    <p>Data sent between the app and Firebase, RevenueCat or our website is encrypted in transit (HTTPS), and account data is only readable by the signed-in account it belongs to (a league name, weekly XP and streak are shown to other signed-in learners only if you join a league). We keep what we hold to the minimum described here and limit who can access it.</p>
 
     <h2>13. Changes</h2>
     <p>If we change this policy, we will post the new version here and update the date at the top. If a change is significant, we will also mention it in the app.</p>
